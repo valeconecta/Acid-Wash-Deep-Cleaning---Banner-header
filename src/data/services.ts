@@ -222,13 +222,14 @@ export const serviceData: Record<string, Service> = {
     ],
     whyUs: 'With over 20 years of experience, Waterland Pool\'s provides acid wash and deep pool cleaning services with precision and attention to detail.',
     gallery: [
-      'https://drive.google.com/thumbnail?id=1sU2S8J3AVaQCRmIlGAfS_Y00Q3fqZ9xo&sz=w1000',
-      'https://drive.google.com/thumbnail?id=1q6TmDul3Ffz8NFmEXpiXOiIxGRjnJPzI&sz=w1000',
-      'https://drive.google.com/thumbnail?id=1VN8SzNRFtXPI7pJOeMhOEFpKGC6r6nrr&sz=w1000',
-      'https://drive.google.com/thumbnail?id=1v8bwqFoJjdn0E8OR_33ZrZ7vm3gOTHpN&sz=w1000',
-      'https://drive.google.com/thumbnail?id=1iJi9AEQYFLIfx3WeemQ4jWSPf6W4-581&sz=w1000',
-      'https://drive.google.com/thumbnail?id=1eyV_srO6itfv9cCWftxyvVhZv20dgun3&sz=w1000',
-      'https://drive.google.com/thumbnail?id=1u894NABX0Go1Cleijm_uAxotr1oDQ4yL&sz=w1000'
+      'https://drive.google.com/thumbnail?id=1wCPEDB9pu1XArq5Ka15Eoj2oYY94149r&sz=w1000',
+      'https://drive.google.com/thumbnail?id=1C9PIL1pFaCEMcbl1rlO6XCnzFFEtSzAw&sz=w1000',
+      'https://drive.google.com/thumbnail?id=1dY0p7GYSPDSlaj9RLyBOrH6k_U0wmhXR&sz=w1000',
+      'https://drive.google.com/thumbnail?id=12LROXh_WJjmSTyWx81GSXIW9GiQ-hlP4&sz=w1000',
+      'https://drive.google.com/thumbnail?id=1Gc6uXvv-X2thEadM8ZHcqS5tFDSwQr0T&sz=w1000',
+      'https://drive.google.com/thumbnail?id=1_WPe8ybf2YihfaFIwRNVcT-0CI51CUA6&sz=w1000',
+      'https://drive.google.com/thumbnail?id=18pOWi8VW81H1k2O_8hGcJE-NlzPbr1aM&sz=w1000',
+      'https://drive.google.com/thumbnail?id=1IuGpM-uNMdU8hKKBthlZDmUiZaHF3h2_&sz=w1000'
     ]
   },
   'automation': {
